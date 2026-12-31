@@ -20,18 +20,18 @@ Analysis is prepared with Claude and updated as the season goes, either live in 
 5. Results and key returns
 6. Lessons and next steps
 
-## Season snapshot
+## Season snapshot (GW14–GW18)
 
-| GW | Chip | Captain | Transfers | Points |
-| --- | --- | --- | --- | --- |
-| 14 | Bench Boost | Haaland | Konsa → Muharemović, Rogers → Barnes | n/a |
-| 15 | none | Haaland | none | n/a |
-| 16 | Triple Captain | Haaland | none | 109 (avg 68, highest 155) |
-| 17 | none | Haaland | Jackson → João Pedro | n/a |
-| 18 | none | Haaland | n/a | in progress |
-| 19 | none available | Haaland (planned) | 1 free transfer, £0.5m | upcoming |
+| GW | Chip | Captain | Points | Average | Highest |
+| --- | --- | --- | --- | --- | --- |
+| 14 | Bench Boost | Haaland | 61 | 48 | 122 |
+| 15 | none | Haaland | 77 | 55 | 145 |
+| 16 | Triple Captain | Haaland | 109 | 68 | 155 |
+| 17 | none | Haaland | 53 | 60 | 136 |
+| 18 | none | Haaland | 61 | 56 | 140 |
+| 19 | none available | Haaland (planned) | upcoming | | |
 
-Points marked n/a were not recorded in the notes; fill them in from the FPL app.
+Five-week total: 361 points against an average of 287. Above average in four of five weeks; only GW17 fell short.
 
 ## Chips
 
