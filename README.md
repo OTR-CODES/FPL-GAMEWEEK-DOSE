@@ -58,6 +58,7 @@ GW19 deadline: Fri 1 Jan 2027, 18:30 UK (21:30 Nairobi). The first set of chips 
 - [GW14](gameweeks/GW14.md) · [GW15](gameweeks/GW15.md) · [GW16](gameweeks/GW16.md) · [GW17](gameweeks/GW17.md) · [GW18](gameweeks/GW18.md) · [GW19](gameweeks/GW19.md)
 - [Watchlist](watchlist.md)
 - [Second-half chip plan](chips-plan.md)
+- [Wildcard draft (GW20)](wildcard-draft.md)
 
 ## Suggested GitHub "About" text
 
