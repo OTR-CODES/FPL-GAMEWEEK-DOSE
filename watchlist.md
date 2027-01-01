@@ -1,10 +1,18 @@
-# Watchlist
+# Shortlist (as of GW19)
 
-| Player | Price | Note |
-| --- | --- | --- |
-| Alysson (Villa) | about £5.1m | 8 goals in 8 starts, about 4.5% owned, at Bournemouth in GW19; reportedly one booking from a ban |
-| Manzambi | £6.2m | 73 points, steady |
-| Ouattara | £6.3m | more assists than goals; Brentford play Arsenal after GW19 |
-| McGinn (owned) | £5.3m | 14 points off the bench in GW18; still a low-ceiling player |
+## Own squad, points GW14-18 (captaincy not counted)
+Barnes 40, Haaland 39, De Cuyper 34, Groß 29, McGinn 27, Kluivert 25, Muharemović 25, Hall 22, Mbeumo 18, Raya 11, Calafiori 7.
 
-Prices as of GW19 planning; check the app before moving.
+## Targets
+| Pos | Player | Price | Note |
+| --- | --- | --- | --- |
+| MID | Szoboszlai | £6.9m | 28 pts in last five, set pieces |
+| MID | B. Fernandes | £11.8m | Top five-week projection |
+| MID | Gibbs-White | £7.9m | Good chances created, returns lagging |
+| MID | Wirtz | £8.0m | 16 pts in GW18, consistency unproven |
+| FWD | Isak | £9.1m | Strong projection |
+| DEF | Vuskovic | £5.7m | Second-highest-scoring defender |
+| DEF | António Silva | £5.3m | Nailed, defensive contribution points |
+| DEF | Gabriel | £8.4m | Arsenal clean sheets |
+
+Check form, fixtures and team news again before any Wildcard.
